@@ -177,10 +177,12 @@ For detailed information about the methodology, dataset generation, model design
 
 ## Contributors
 
-This project was developed collaboratively.
+This project was developed collaboratively by:
 
 - Ruthvik Korukonda
 - Sai Ram Boddu
+- Bheemavarapu Bhavya
+- Hemanth Yedla
 
 ---
 
